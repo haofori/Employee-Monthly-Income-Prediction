@@ -1,0 +1,713 @@
+Employee_ID,Age,Gender,Education,Years_Experience,Department,Job_Level,Hours_Per_Week,Performance_Score,Training_Hours,Monthly_Income
+EMP0001,49.0,Female,Diploma,25.0,Finance,2,49,3.0,28.0,12850.75
+EMP0002,44.0,Female,Bachelor's,18.0,Marketing,2,44,3.5,,11729.42
+EMP0003,21.0,Female,Bachelor's,0.0,HR,1,43,3.9,75.0,8227.06
+EMP0004,21.0,Male,Bachelor's,0.0,HR,1,53,3.4,66.0,6717.45
+EMP0005,61.0,Male,Diploma,34.0,HR,5,40,,53.0,18158.37
+EMP0006,32.0,Male,Bachelor's,12.0,Finance,3,45,2.8,26.0,13571.86
+EMP0007,46.0,Female,PhD,22.0,IT,4,46,4.0,7.0,17781.19
+EMP0008,32.0,Female,Bachelor's,12.0,Finance,2,40,4.8,18.0,11702.24
+EMP0009,26.0,Female,Bachelor's,1.0,HR,1,39,2.7,27.0,5762.63
+EMP0010,37.0,Female,Bachelor's,11.0,IT,2,38,3.7,37.0,11919.55
+EMP0011,39.0,Female,Master's,13.0,Operations,3,40,3.1,7.0,11643.53
+EMP0012,40.0,Male,High School,17.0,Marketing,2,42,4.2,34.0,10844.56
+EMP0013,,Female,Bachelor's,26.0,Operations,5,37,2.8,15.0,17044.64
+EMP0014,48.0,Male,Master's,22.0,Operations,4,38,3.9,41.0,16554.51
+EMP0015,26.0,Female,Bachelor's,0.0,HR,1,41,2.1,23.0,6496.0
+EMP0016,27.0,Female,Master's,0.0,IT,2,31,3.4,16.0,9954.7
+EMP0017,38.0,Male,Bachelor's,14.0,Finance,3,34,3.0,21.0,11108.84
+EMP0018,25.0,Female,Bachelor's,0.0,IT,1,42,3.8,40.0,8210.86
+EMP0019,41.0,Female,Bachelor's,19.0,Marketing,4,46,3.0,43.0,13848.45
+EMP0020,34.0,Female,Bachelor's,7.0,Marketing,2,38,3.7,13.0,9473.34
+EMP0021,36.0,Male,Master's,11.0,Operations,3,52,3.6,54.0,12467.76
+EMP0022,38.0,Female,Bachelor's,11.0,Operations,2,36,3.5,31.0,11342.84
+EMP0023,40.0,Female,Bachelor's,13.0,Marketing,2,48,4.8,28.0,11641.72
+EMP0024,38.0,Male,Diploma,13.0,IT,1,47,4.0,40.0,9288.29
+EMP0025,46.0,Female,Bachelor's,26.0,IT,5,47,3.8,63.0,16698.98
+EMP0026,24.0,Male,Bachelor's,0.0,HR,1,40,4.1,,7155.13
+EMP0027,37.0,Male,Master's,10.0,HR,2,45,3.8,46.0,12424.29
+EMP0028,52.0,Male,PhD,32.0,HR,4,44,3.6,20.0,16327.98
+EMP0029,40.0,Male,High School,15.0,Finance,3,36,3.9,50.0,11117.5
+EMP0030,37.0,Male,Master's,13.0,Operations,2,46,3.6,63.0,12145.35
+EMP0031,44.0,Male,Diploma,18.0,Marketing,3,53,2.2,36.0,13370.07
+EMP0032,52.0,Female,Bachelor's,24.0,IT,5,44,3.9,34.0,16250.06
+EMP0033,36.0,Male,PhD,8.0,Finance,1,42,3.8,12.0,12298.95
+EMP0034,37.0,Male,,9.0,Marketing,2,30,2.6,22.0,10398.49
+EMP0035,32.0,Male,Diploma,11.0,Finance,3,50,4.5,59.0,10443.19
+EMP0036,45.0,Female,Bachelor's,20.0,IT,4,45,3.3,42.0,15440.01
+EMP0037,55.0,Male,High School,29.0,IT,4,40,3.8,21.0,15410.19
+EMP0038,34.0,Female,High School,13.0,HR,3,33,4.2,11.0,10633.73
+EMP0039,49.0,Female,Bachelor's,23.0,Finance,5,27,4.3,2.0,16987.41
+EMP0040,39.0,Female,Master's,17.0,IT,3,46,4.0,45.0,15001.34
+EMP0041,30.0,Male,High School,4.0,Marketing,3,36,3.2,26.0,11233.64
+EMP0042,30.0,Male,Bachelor's,7.0,IT,2,42,4.5,57.0,10622.32
+EMP0043,42.0,Male,High School,17.0,Finance,3,42,3.8,41.0,11839.83
+EMP0044,28.0,Female,Master's,2.0,HR,2,35,3.9,34.0,10552.98
+EMP0045,38.0,Female,Master's,13.0,Finance,3,48,2.5,23.0,12229.61
+EMP0046,57.0,Female,Diploma,29.0,Marketing,5,140,3.5,52.0,136628.0
+EMP0047,28.0,Female,Bachelor's,3.0,Finance,2,42,2.1,18.0,8749.91
+EMP0048,25.0,Female,Bachelor's,0.0,Marketing,1,38,2.9,20.0,8481.26
+EMP0049,46.0,Male,Bachelor's,26.0,HR,5,40,4.4,39.0,17105.42
+EMP0050,42.0,Male,Bachelor's,20.0,IT,4,38,4.7,15.0,13973.93
+EMP0051,41.0,Male,PhD,15.0,Operations,4,61,4.2,34.0,15371.7
+EMP0052,26.0,Female,Diploma,0.0,Finance,1,43,3.3,36.0,7007.6
+EMP0053,22.0,Female,Bachelor's,0.0,Marketing,1,43,3.2,50.0,5442.0
+EMP0054,38.0,Female,Master's,17.0,Marketing,3,39,3.5,28.0,13640.92
+EMP0055,39.0,Female,Master's,14.0,Operations,3,51,3.3,40.0,13272.51
+EMP0056,24.0,Male,Bachelor's,0.0,Finance,1,43,4.2,43.0,8262.08
+EMP0057,48.0,Female,Master's,26.0,Marketing,4,29,3.6,40.0,15841.14
+EMP0058,,Male,Bachelor's,7.0,IT,2,41,2.4,74.0,9109.36
+EMP0059,37.0,Female,Diploma,11.0,Operations,3,39,2.8,26.0,10787.32
+EMP0060,45.0,Male,Master's,18.0,HR,4,45,3.7,50.0,15952.68
+EMP0061,33.0,Female,PhD,8.0,Operations,2,46,2.4,19.0,13816.21
+EMP0062,50.0,Female,High School,28.0,Finance,3,40,3.9,39.0,14794.54
+EMP0063,47.0,Female,Master's,22.0,Operations,3,40,4.7,27.0,13396.27
+EMP0064,55.0,Male,Master's,28.0,Finance,5,33,3.0,38.0,18140.22
+EMP0065,42.0,Female,Diploma,15.0,Finance,3,43,3.9,33.0,11826.02
+EMP0066,36.0,Female,High School,14.0,Marketing,3,47,4.7,24.0,12982.72
+EMP0067,36.0,Male,Master's,13.0,IT,3,41,3.3,3.0,12338.35
+EMP0068,30.0,Female,PhD,2.0,Operations,1,48,,15.0,10245.64
+EMP0069,52.0,Female,PhD,28.0,Marketing,5,43,2.7,80.0,20104.08
+EMP0070,64.0,Male,High School,42.0,IT,5,38,3.5,19.0,18977.53
+EMP0071,35.0,Female,Bachelor's,15.0,Marketing,3,42,,14.0,12853.88
+EMP0072,43.0,Male,Diploma,22.0,IT,3,49,3.6,17.0,12549.27
+EMP0073,44.0,Male,High School,24.0,Finance,5,37,4.1,31.0,15899.06
+EMP0074,46.0,Female,High School,25.0,HR,4,47,3.4,17.0,13873.86
+EMP0075,24.0,Female,Bachelor's,3.0,IT,1,34,3.9,42.0,8732.11
+EMP0076,37.0,M,Bachelor's,17.0,IT,3,47,4.0,9.0,12637.43
+EMP0077,53.0,Male,Bachelor's,33.0,Operations,5,48,3.2,6.0,18370.22
+EMP0078,36.0,Female,Bachelor's,13.0,IT,2,44,2.3,37.0,11160.11
+EMP0079,42.0,Female,Diploma,21.0,Operations,4,38,2.9,23.0,12993.62
+EMP0080,55.0,Male,Bachelor's,29.0,Marketing,4,31,4.2,25.0,16343.15
+EMP0081,64.0,Male,Bachelor's,41.0,HR,5,54,3.3,22.0,19452.56
+EMP0082,36.0,Male,Master's,16.0,Marketing,3,42,2.4,16.0,11366.14
+EMP0083,53.0,Female,Master's,29.0,Operations,4,46,4.2,13.0,16069.81
+EMP0084,32.0,Female,Bachelor's,5.0,Finance,1,43,3.4,19.0,10536.41
+EMP0085,34.0,Male,Master's,14.0,HR,4,41,3.6,9.0,14595.25
+EMP0086,35.0,Female,High School,14.0,HR,2,37,3.7,24.0,10694.16
+EMP0087,54.0,Male,Bachelor's,26.0,Finance,4,40,4.2,25.0,17906.01
+EMP0088,27.0,Male,PhD,1.0,Finance,1,36,4.3,18.0,8641.08
+EMP0089,50.0,Female,Master's,22.0,Finance,4,31,4.7,22.0,17838.5
+EMP0090,51.0,Male,Master's,30.0,Finance,5,44,2.7,76.0,16665.14
+EMP0091,32.0,Male,Master's,6.0,Human Resources,2,44,,18.0,10048.77
+EMP0092,48.0,Female,Master's,25.0,Finance,4,34,3.2,20.0,17342.62
+EMP0093,42.0,Male,,17.0,Operations,3,39,4.0,14.0,12743.67
+EMP0094,47.0,Male,High School,,HR,3,100,,20.0,
+EMP0095,35.0,Female,Master's,15.0,Finance,3,40,5.0,89.0,12958.02
+EMP0096,37.0,Male,Diploma,9.0,Finance,3,39,3.4,10.0,10814.95
+EMP0097,43.0,Male,Diploma,20.0,Marketing,4,45,3.5,33.0,13245.31
+EMP0098,33.0,Male,High School,,Operations,2,46,3.5,21.0,9149.1
+EMP0099,44.0,Male,Bachelor's,21.0,Finance,3,44,3.7,10.0,12304.59
+EMP0100,26.0,Male,Bachelor's,5.0,IT,1,43,3.2,11.0,9555.3
+EMP0101,35.0,Male,Master's,9.0,Operations,2,45,4.0,51.0,11127.8
+EMP0102,52.0,Female,Bachelor's,29.0,Operations,4,45,3.4,87.0,15478.52
+EMP0103,31.0,Male,PhD,9.0,Finance,2,27,2.9,11.0,11938.05
+EMP0104,46.0,Male,Bachelor's,26.0,IT,4,46,3.6,92.0,15560.67
+EMP0105,35.0,Female,Bachelor's,10.0,IT,2,44,3.6,24.0,10765.95
+EMP0106,50.0,Male,Bachelor's,29.0,Finance,5,43,3.6,30.0,17287.51
+EMP0107,52.0,Female,Master's,29.0,Marketing,4,43,4.8,100.0,16846.79
+EMP0108,32.0,Male,High School,8.0,Operations,3,43,3.1,22.0,11649.04
+EMP0109,37.0,Female,Bachelor's,11.0,Finance,3,38,3.9,22.0,15771.81
+EMP0110,22.0,Male,Master's,2.0,IT,1,39,5.0,21.0,10239.61
+EMP0111,43.0,Male,Bachelor's,17.0,Finance,3,36,4.4,23.0,13203.71
+EMP0112,33.0,Female,Bachelor's,12.0,Marketing,3,30,3.3,43.0,12227.62
+EMP0113,36.0,Female,Diploma,9.0,Finance,2,45,4.8,35.0,12252.25
+EMP0114,51.0,Male,Master's,23.0,Operations,5,42,2.8,15.0,16790.39
+EMP0115,37.0,Female,Bachelor's,17.0,Finance,4,35,4.1,45.0,13824.44
+EMP0116,40.0,Male,Bachelor's,12.0,IT,2,48,3.3,51.0,10610.58
+EMP0117,33.0,Male,Diploma,8.0,Finance,1,33,3.8,31.0,7359.7
+EMP0118,34.0,Female,Bachelor's,6.0,HR,3,34,3.9,16.0,11281.93
+EMP0119,41.0,Female,Diploma,17.0,Finance,3,46,3.0,43.0,11884.75
+EMP0120,21.0,Female,High School,0.0,HR,2,43,2.8,52.0,6739.87
+EMP0121,38.0,Female,,12.0,Marketing,2,42,3.0,34.0,11915.04
+EMP0122,36.0,Male,High School,,Operations,2,51,3.4,21.0,9613.3
+EMP0123,26.0,Female,Bachelor's,0.0,Marketing,1,44,,53.0,7479.81
+EMP0124,40.0,Female,Master's,13.0,Operations,2,51,4.0,16.0,9001.07
+EMP0125,42.0,Male,PhD,17.0,Finance,4,44,4.2,50.0,15233.3
+EMP0126,35.0,Male,Master's,15.0,Finance,4,37,4.2,17.0,14622.87
+EMP0127,34.0,Female,,12.0,IT,2,38,5.0,14.0,11619.98
+EMP0128,45.0,Female,Bachelor's,17.0,Operations,3,45,2.7,21.0,12150.44
+EMP0129,21.0,Male,Bachelor's,0.0,Marketing,1,49,3.6,8.0,8496.18
+EMP0130,31.0,Male,Master's,4.0,Marketing,2,48,2.3,46.0,10980.1
+EMP0131,27.0,Female,Master's,4.0,IT,1,33,4.3,11.0,9283.8
+EMP0132,21.0,Male,Bachelor's,1.0,HR,2,39,3.9,7.0,9680.02
+EMP0133,34.0,Male,Master's,9.0,Operations,3,47,4.7,86.0,11911.91
+EMP0134,42.0,Male,PhD,20.0,Marketing,4,48,1.8,25.0,14754.08
+EMP0135,39.0,Male,High School,12.0,Operations,2,37,4.5,11.0,9332.31
+EMP0136,42.0,Male,Master's,21.0,HR,4,55,2.9,17.0,15310.7
+EMP0137,21.0,Male,Master's,0.0,Marketing,1,47,4.3,42.0,7761.2
+EMP0138,46.0,Female,Bachelor's,24.0,IT,4,37,3.2,15.0,16635.12
+EMP0139,26.0,Male,Bachelor's,5.0,HR,2,39,3.1,16.0,10400.59
+EMP0140,26.0,Female,Master's,4.0,Finance,2,46,3.7,9.0,10953.26
+EMP0141,45.0,Male,Bachelor's,18.0,Finance,2,41,3.4,33.0,11429.15
+EMP0142,33.0,Male,PhD,9.0,Operations,2,40,3.7,5.0,11743.07
+EMP0143,47.0,Male,High School,27.0,Marketing,5,40,3.6,42.0,14446.76
+EMP0144,42.0,Male,Bachelor's,18.0,Operations,2,46,3.7,26.0,10278.18
+EMP0145,32.0,Male,PhD,5.0,Marketing,1,43,4.2,71.0,10988.22
+EMP0146,34.0,Male,Master's,11.0,IT,3,40,4.0,40.0,12823.34
+EMP0147,,Female,Bachelor's,9.0,Marketing,3,44,4.0,30.0,12531.73
+EMP0148,37.0,Male,High School,11.0,Operations,3,35,3.0,28.0,10032.69
+EMP0149,35.0,Female,Master's,14.0,HR,3,38,3.4,40.0,13208.65
+EMP0150,42.0,Female,Bachelor's,16.0,IT,2,47,4.2,14.0,12275.49
+EMP0151,44.0,Female,PhD,24.0,Marketing,5,49,3.8,8.0,19381.64
+EMP0152,34.0,Female,Bachelor's,11.0,IT,2,42,4.1,44.0,9716.64
+EMP0153,33.0,Male,Bachelor's,6.0,Operations,3,43,3.9,18.0,10159.76
+EMP0154,37.0,Male,High School,17.0,Marketing,3,45,3.0,29.0,11189.71
+EMP0155,37.0,Female,Bachelor's,15.0,Operations,2,26,2.6,59.0,10310.14
+EMP0156,47.0,Male,Bachelor's,20.0,Operations,4,45,3.5,31.0,13764.62
+EMP0157,56.0,Female,,32.0,Finance,5,43,3.3,17.0,20553.58
+EMP0158,41.0,Male,Diploma,20.0,IT,2,49,3.7,26.0,13111.89
+EMP0159,36.0,Male,Master's,13.0,Operations,3,36,4.4,74.0,13710.96
+EMP0160,34.0,Male,Bachelor's,7.0,Finance,2,37,3.2,57.0,10016.72
+EMP0161,40.0,F,PhD,16.0,Operations,2,43,4.0,15.0,13491.65
+EMP0162,40.0,Female,Diploma,14.0,HR,4,48,3.1,27.0,13618.81
+EMP0163,37.0,Male,Bachelor's,9.0,Marketing,2,46,4.8,45.0,10700.57
+EMP0164,40.0,Male,Bachelor's,,Marketing,3,41,3.6,25.0,14101.85
+EMP0165,44.0,Female,Master's,23.0,Operations,4,44,4.6,12.0,15669.1
+EMP0166,41.0,Female,Bachelor's,14.0,Operations,3,30,3.7,28.0,10983.87
+EMP0167,31.0,Male,High School,9.0,Finance,3,42,2.6,32.0,8728.39
+EMP0168,40.0,Male,High School,16.0,IT,4,34,5.0,29.0,13917.87
+EMP0169,49.0,Male,High School,28.0,Operations,5,44,3.8,41.0,16565.97
+EMP0170,29.0,Male,Bachelor's,8.0,IT,1,43,3.5,61.0,9879.5
+EMP0171,38.0,Male,Master's,10.0,IT,3,39,4.6,66.0,13251.74
+EMP0172,41.0,Female,PhD,17.0,Operations,4,35,4.0,13.0,16680.91
+EMP0173,29.0,Female,Diploma,9.0,Operations,2,42,2.4,23.0,8808.83
+EMP0174,43.0,Male,Master's,20.0,Operations,4,45,3.4,10.0,13829.87
+EMP0175,44.0,Female,Master's,18.0,Marketing,3,56,2.7,66.0,14088.42
+EMP0176,32.0,Female,High School,8.0,HR,3,46,2.1,,9704.85
+EMP0177,42.0,Female,Master's,15.0,Finance,4,40,3.1,31.0,15140.3
+EMP0178,43.0,female,Bachelor's,15.0,Operations,3,39,4.2,35.0,12299.51
+EMP0179,29.0,Female,Bachelor's,9.0,I.T.,2,42,3.7,9.0,9739.03
+EMP0180,24.0,Male,Bachelor's,0.0,HR,1,29,2.7,63.0,7741.98
+EMP0181,44.0,Male,,16.0,HR,5,45,3.7,79.0,16359.71
+EMP0182,35.0,Female,Master's,8.0,Marketing,3,-10,4.4,42.0,12897.23
+EMP0183,21.0,Female,Diploma,0.0,Operations,2,42,3.2,13.0,8649.71
+EMP0184,43.0,Female,PhD,18.0,Finance,3,45,3.5,25.0,15082.85
+EMP0185,32.0,Female,Master's,12.0,Finance,2,40,3.9,6.0,11967.34
+EMP0186,38.0,Male,PhD,15.0,IT,3,42,4.3,50.0,14191.67
+EMP0187,37.0,Female,Diploma,12.0,HR,2,48,2.7,6.0,9406.48
+EMP0188,42.0,Male,Bachelor's,21.0,HR,4,29,3.9,29.0,14243.24
+EMP0189,54.0,Female,Master's,30.0,Finance,5,44,2.7,29.0,18171.84
+EMP0190,50.0,Male,Diploma,28.0,HR,5,39,3.8,,16551.51
+EMP0191,37.0,Female,Master's,10.0,IT,2,35,4.5,35.0,11857.96
+EMP0192,46.0,Male,Master's,24.0,Operations,3,43,3.0,16.0,15266.43
+EMP0193,51.0,Female,Master's,25.0,Operations,4,40,3.3,58.0,16345.23
+EMP0194,29.0,Female,Bachelor's,4.0,Marketing,2,34,2.3,66.0,9543.31
+EMP0195,34.0,Female,Diploma,10.0,Finance,2,40,3.0,13.0,8146.38
+EMP0196,42.0,Male,Bachelor's,14.0,Operations,2,42,3.2,13.0,9751.13
+EMP0197,41.0,Male,Diploma,14.0,Operations,2,51,3.9,10.0,11895.86
+EMP0198,28.0,Female,Bachelor's,0.0,Finance,2,48,3.2,22.0,7990.49
+EMP0199,37.0,Male,Bachelor's,11.0,HR,3,40,4.7,63.0,12610.54
+EMP0200,25.0,Male,High School,0.0,Marketing,1,53,3.5,56.0,7526.93
+EMP0201,45.0,Male,Master's,18.0,Marketing,2,41,4.2,16.0,13595.36
+EMP0202,42.0,Female,Master's,18.0,Finance,3,41,,49.0,15576.26
+EMP0203,37.0,Female,Bachelor's,10.0,IT,2,45,3.7,32.0,11112.25
+EMP0204,44.0,Male,High School,21.0,IT,1,46,3.8,27.0,11663.59
+EMP0205,38.0,Male,High School,16.0,Operations,4,49,3.1,33.0,12260.56
+EMP0206,32.0,Male,Bachelor's,10.0,IT,2,46,3.1,30.0,10279.01
+EMP0207,44.0,Male,Diploma,21.0,HR,3,29,3.3,23.0,12083.44
+EMP0208,37.0,Male,Bachelor's,12.0,IT,1,39,2.9,26.0,7949.11
+EMP0209,37.0,Female,High School,15.0,Finance,3,38,4.5,29.0,11077.36
+EMP0210,37.0,Male,Bachelor's,11.0,IT,3,44,4.4,12.0,12926.85
+EMP0211,21.0,Male,PhD,1.0,Finance,1,56,2.9,24.0,9100.6
+EMP0212,120.0,Male,Diploma,14.0,Marketing,3,46,4.6,22.0,11894.04
+EMP0213,38.0,Male,Bachelor's,12.0,HR,3,39,3.7,11.0,11089.06
+EMP0214,42.0,Female,Bachelor's,21.0,Marketing,3,44,3.5,,14582.67
+EMP0215,48.0,Female,Diploma,26.0,HR,4,50,3.2,70.0,14165.59
+EMP0216,,Male,Diploma,9.0,IT,2,41,3.2,59.0,10466.47
+EMP0217,33.0,Female,Bachelor's,12.0,Finance,3,35,,72.0,11930.12
+EMP0218,34.0,Male,,6.0,Operations,1,44,4.8,22.0,8814.82
+EMP0219,23.0,Female,Master's,0.0,Finance,1,35,1.9,35.0,6945.02
+EMP0220,120.0,Female,Diploma,11.0,IT,2,40,3.7,53.0,8891.78
+EMP0221,,Female,PhD,21.0,HR,4,45,4.6,22.0,17537.89
+EMP0222,36.0,Male,Bachelor's,9.0,Operations,3,42,3.7,22.0,10885.25
+EMP0223,32.0,Male,Diploma,6.0,Finance,1,29,3.0,21.0,8165.29
+EMP0224,22.0,Male,Master's,0.0,HR,1,48,3.8,53.0,8097.51
+EMP0225,46.0,Male,Bachelor's,22.0,Operations,3,35,2.9,11.0,12479.68
+EMP0226,,Female,Master's,5.0,HR,1,34,4.2,12.0,10011.76
+EMP0227,39.0,Male,Master's,,HR,3,46,3.5,32.0,13598.13
+EMP0228,24.0,Female,High School,3.0,Human Resources,3,40,3.7,41.0,8506.51
+EMP0229,54.0,Male,PhD,33.0,Marketing,5,53,4.3,55.0,18488.0
+EMP0230,51.0,Female,Bachelor's,30.0,Marketing,5,140,4.3,27.0,17398.22
+EMP0231,28.0,Male,PhD,0.0,Marketing,1,40,3.4,80.0,
+EMP0232,38.0,Male,Master's,17.0,IT,3,33,3.5,7.0,13349.14
+EMP0233,37.0,Male,High School,17.0,IT,4,37,2.6,43.0,12917.15
+EMP0234,38.0,Male,Master's,15.0,Finance,3,41,4.5,16.0,12167.36
+EMP0235,36.0,Female,Master's,10.0,Finance,2,42,3.1,34.0,10912.15
+EMP0236,150.0,Male,Bachelor's,27.0,Operations,5,43,3.4,14.0,18386.22
+EMP0237,40.0,Female,Bachelor's,17.0,HR,3,49,2.0,40.0,12119.71
+EMP0238,33.0,Female,PhD,9.0,Finance,2,42,3.0,33.0,11996.01
+EMP0239,59.0,Male,Bachelor's,39.0,Finance,5,37,3.0,29.0,18775.93
+EMP0240,54.0,Female,Bachelor's,27.0,Marketing,4,41,3.7,62.0,14940.61
+EMP0241,45.0,Male,Diploma,24.0,Marketing,5,43,4.4,21.0,15438.18
+EMP0242,44.0,Female,Master's,19.0,Finance,3,49,3.4,23.0,16183.69
+EMP0243,52.0,Male,Diploma,31.0,HR,5,57,5.0,12.0,16682.34
+EMP0244,44.0,Male,Master's,18.0,IT,2,40,5.0,40.0,14678.86
+EMP0245,32.0,Male,PhD,8.0,IT,2,44,5.0,23.0,
+EMP0246,31.0,Male,Bachelor's,6.0,Operations,2,44,3.6,14.0,8531.59
+EMP0247,50.0,Male,Diploma,22.0,Finance,3,39,3.2,8.0,12255.14
+EMP0248,39.0,Female,Diploma,11.0,HR,1,44,3.0,43.0,7553.32
+EMP0249,43.0,Female,PhD,19.0,Marketing,3,41,2.9,34.0,13437.71
+EMP0250,30.0,Female,Bachelor's,9.0,IT,1,55,3.7,9.0,11042.75
+EMP0251,41.0,Male,Master's,21.0,Marketing,4,47,2.8,42.0,15021.31
+EMP0252,36.0,Male,Bachelor's,15.0,IT,2,40,2.6,38.0,10966.87
+EMP0253,30.0,Female,Bachelor's,9.0,Finance,3,50,3.9,,12648.92
+EMP0254,42.0,Female,High School,22.0,HR,4,34,3.7,64.0,14662.79
+EMP0255,35.0,Female,High School,8.0,Operations,2,57,3.2,28.0,8364.13
+EMP0256,55.0,Female,Master's,31.0,HR,5,47,4.0,15.0,20209.12
+EMP0257,21.0,Male,Diploma,0.0,HR,1,31,3.4,12.0,6546.87
+EMP0258,43.0,Male,Master's,18.0,HR,4,38,3.2,6.0,14913.08
+EMP0259,,Male,Bachelor's,30.0,Operations,5,40,2.9,23.0,17079.79
+EMP0260,21.0,Female,PhD,0.0,IT,1,32,2.6,24.0,10249.31
+EMP0261,34.0,Male,Diploma,11.0,HR,1,42,2.9,29.0,9094.72
+EMP0262,38.0,Male,PhD,12.0,HR,2,46,3.0,20.0,12941.55
+EMP0263,35.0,Male,Bachelor's,10.0,IT,2,52,2.3,49.0,10782.88
+EMP0264,34.0,Female,PhD,7.0,Marketing,2,40,3.7,22.0,10707.88
+EMP0265,47.0,Female,PhD,23.0,Finance,5,48,3.0,28.0,18388.23
+EMP0266,35.0,Female,PhD,7.0,HR,2,43,3.0,13.0,11440.29
+EMP0267,42.0,Male,Master's,18.0,IT,3,40,3.4,15.0,14598.77
+EMP0268,31.0,Male,Bachelor's,6.0,Marketing,3,37,4.2,34.0,11490.4
+EMP0269,44.0,Female,Bachelor's,22.0,HR,4,42,4.0,42.0,15189.99
+EMP0270,64.0,Male,Master's,42.0,Finance,5,30,3.0,29.0,20612.73
+EMP0271,49.0,Male,High School,25.0,HR,4,42,4.2,44.0,15060.39
+EMP0272,40.0,Female,Master's,12.0,Operations,2,41,3.6,15.0,12858.88
+EMP0273,32.0,Male,Master's,8.0,Marketing,2,31,4.0,16.0,11240.89
+EMP0274,46.0,Male,Diploma,,IT,3,46,2.9,27.0,12430.89
+EMP0275,33.0,Female,Master's,6.0,IT,3,52,2.9,48.0,11788.25
+EMP0276,41.0,Female,Diploma,16.0,Operations,3,36,3.5,42.0,13591.06
+EMP0277,22.0,Male,Bachelor's,0.0,Marketing,1,46,4.1,42.0,6938.87
+EMP0278,30.0,Female,Bachelor's,5.0,Marketing,1,48,4.5,23.0,7953.76
+EMP0279,36.0,Male,Bachelor's,8.0,Finance,2,36,4.0,31.0,10255.38
+EMP0280,35.0,Male,Master's,15.0,Marketing,2,49,4.7,20.0,11943.31
+EMP0281,36.0,Male,Master's,10.0,Marketing,3,43,2.6,41.0,10744.63
+EMP0282,45.0,Male,Diploma,22.0,Operations,5,47,3.1,52.0,14546.52
+EMP0283,42.0,Male,PhD,21.0,HR,5,42,2.6,33.0,16015.28
+EMP0284,42.0,Male,Master's,18.0,Marketing,4,49,3.1,69.0,14919.34
+EMP0285,50.0,Male,Bachelor's,23.0,Operations,3,48,2.8,16.0,
+EMP0286,49.0,Female,Diploma,26.0,IT,3,55,3.6,15.0,13588.52
+EMP0287,34.0,Female,Bachelor's,14.0,Operations,3,41,2.3,60.0,13363.76
+EMP0288,48.0,Female,Bachelor's,21.0,Finance,4,38,4.9,29.0,15698.88
+EMP0289,41.0,Male,Bachelor's,20.0,Finance,3,38,2.4,36.0,12424.16
+EMP0290,39.0,Female,Master's,16.0,HR,3,41,3.6,64.0,12333.41
+EMP0291,34.0,Male,Master's,7.0,IT,1,47,3.9,20.0,10204.82
+EMP0292,33.0,Male,Bachelor's,8.0,Marketing,3,48,3.7,12.0,10653.16
+EMP0293,35.0,Male,Master's,12.0,Marketing,2,36,3.8,39.0,11504.97
+EMP0294,55.0,Male,Diploma,30.0,HR,4,47,2.6,16.0,14530.65
+EMP0295,54.0,Female,Bachelor's,28.0,Operations,5,41,4.2,13.0,19148.28
+EMP0296,38.0,Female,Bachelor's,13.0,HR,3,33,4.1,32.0,10657.85
+EMP0297,37.0,Male,Master's,15.0,IT,5,41,2.1,45.0,15544.54
+EMP0298,25.0,Male,Bachelor's,0.0,Marketing,1,41,3.7,32.0,7835.87
+EMP0299,32.0,female,Bachelor's,10.0,IT,2,43,4.0,,11744.04
+EMP0300,36.0,Male,Master's,12.0,Marketing,2,35,4.4,42.0,11824.86
+EMP0301,42.0,Female,PhD,20.0,Marketing,4,38,3.6,32.0,15957.03
+EMP0302,48.0,Male,Master's,,Marketing,5,34,3.1,33.0,16922.95
+EMP0303,36.0,Male,Diploma,13.0,Marketing,3,35,3.5,14.0,11603.13
+EMP0304,39.0,Male,Bachelor's,12.0,Finance,3,48,3.1,5.0,12576.58
+EMP0305,34.0,Female,Diploma,6.0,Marketing,1,46,2.3,8.0,5756.34
+EMP0306,38.0,Female,Bachelor's,11.0,Marketing,2,43,4.1,14.0,10209.73
+EMP0307,42.0,Male,Bachelor's,17.0,Marketing,3,36,4.1,19.0,13875.24
+EMP0308,33.0,Female,PhD,8.0,Finance,2,38,2.6,23.0,12926.52
+EMP0309,35.0,Male,Master's,12.0,HR,2,50,3.0,35.0,11026.48
+EMP0310,42.0,Female,Bachelor's,18.0,Finance,4,41,3.7,23.0,13940.18
+EMP0311,43.0,Female,Bachelor's,20.0,HR,4,41,3.2,13.0,13384.28
+EMP0312,34.0,Female,PhD,8.0,IT,3,43,3.9,30.0,12200.18
+EMP0313,33.0,Female,Bachelor's,11.0,HR,2,44,2.6,14.0,10067.43
+EMP0314,34.0,Female,High School,13.0,Operations,2,47,5.0,26.0,10057.69
+EMP0315,44.0,Male,Master's,18.0,HR,3,34,4.4,26.0,
+EMP0316,36.0,Female,Bachelor's,14.0,HR,3,40,4.3,60.0,13468.58
+EMP0317,27.0,Male,High School,0.0,Operations,2,45,3.4,35.0,6966.53
+EMP0318,50.0,Female,PhD,28.0,Operations,5,39,3.5,84.0,19112.42
+EMP0319,52.0,Male,PhD,30.0,HR,4,40,4.3,27.0,18480.36
+EMP0320,47.0,Female,Bachelor's,24.0,Marketing,4,39,3.7,13.0,15378.37
+EMP0321,30.0,Male,,8.0,HR,1,45,3.3,30.0,8435.45
+EMP0322,36.0,Male,Master's,11.0,Marketing,2,41,3.2,30.0,11165.3
+EMP0323,38.0,Female,Diploma,14.0,IT,3,38,3.1,33.0,11696.24
+EMP0324,57.0,Female,High School,29.0,Finance,4,42,4.9,40.0,17210.51
+EMP0325,25.0,Female,Master's,1.0,Marketing,1,36,3.5,45.0,9308.33
+EMP0326,21.0,Female,Bachelor's,0.0,HR,1,36,3.0,12.0,7455.14
+EMP0327,30.0,Male,Bachelor's,10.0,HR,1,44,3.6,13.0,9485.96
+EMP0328,31.0,Female,Master's,10.0,Finance,2,45,4.5,11.0,12416.11
+EMP0329,28.0,F,Bachelor's,1.0,Finance,2,44,3.0,31.0,9650.12
+EMP0330,21.0,Male,PhD,0.0,Finance,1,35,3.3,11.0,7168.47
+EMP0331,24.0,Male,PhD,3.0,Operations,2,39,2.5,31.0,12018.94
+EMP0332,44.0,Male,Bachelor's,16.0,HR,3,42,1.3,87.0,12123.16
+EMP0333,46.0,Male,Master's,25.0,IT,3,41,3.9,15.0,16825.96
+EMP0334,34.0,Female,Diploma,6.0,Marketing,2,38,3.6,12.0,7426.35
+EMP0335,32.0,Female,Master's,10.0,Mktg,3,40,3.0,39.0,12028.0
+EMP0336,40.0,Female,Master's,14.0,Marketing,4,38,,28.0,15744.55
+EMP0337,32.0,Female,Master's,8.0,IT,3,41,,13.0,13823.8
+EMP0338,31.0,Male,Master's,6.0,Finance,2,40,4.3,13.0,11772.11
+EMP0339,33.0,Female,High School,8.0,HR,1,35,2.5,38.0,8568.96
+EMP0340,43.0,Female,Bachelor's,19.0,Finance,4,38,2.9,38.0,14333.5
+EMP0341,38.0,Male,Bachelor's,18.0,Finance,4,38,4.1,31.0,14062.35
+EMP0342,33.0,Male,Bachelor's,10.0,Operations,2,46,3.4,32.0,9759.4
+EMP0343,54.0,Female,PhD,34.0,Finance,4,39,3.1,20.0,18277.95
+EMP0344,31.0,Male,Bachelor's,6.0,HR,1,44,4.4,20.0,8388.08
+EMP0345,31.0,Male,Diploma,4.0,Operations,2,39,4.6,29.0,8512.85
+EMP0346,36.0,Female,Bachelor's,15.0,Operations,3,29,2.8,15.0,11375.92
+EMP0347,38.0,Male,Master's,12.0,Operations,2,49,3.6,20.0,12621.55
+EMP0348,5.0,Male,Diploma,18.0,IT,4,33,3.8,28.0,15669.61
+EMP0349,27.0,Female,Bachelor's,7.0,IT,2,49,2.4,16.0,8918.89
+EMP0350,50.0,Female,Bachelor's,,Marketing,5,44,3.8,69.0,18811.5
+EMP0351,59.0,Male,Diploma,39.0,Finance,5,43,2.5,16.0,19263.27
+EMP0352,35.0,Female,Master's,8.0,Operations,2,43,3.4,54.0,10112.02
+EMP0353,41.0,Male,Bachelor's,17.0,IT,3,53,4.4,12.0,12615.49
+EMP0354,28.0,Female,High School,5.0,HR,1,41,3.3,34.0,7189.31
+EMP0355,28.0,Male,PhD,1.0,HR,1,49,3.9,20.0,10002.38
+EMP0356,42.0,Male,Bachelor's,15.0,HR,3,40,3.9,16.0,11386.2
+EMP0357,21.0,Female,Bachelor's,0.0,IT,1,40,4.0,23.0,7175.36
+EMP0358,26.0,Male,Master's,1.0,Operations,1,35,3.5,7.0,8661.55
+EMP0359,43.0,Female,Master's,23.0,Operations,4,52,4.2,18.0,17009.84
+EMP0360,34.0,Female,Master's,8.0,IT,3,44,,45.0,12509.45
+EMP0361,31.0,Male,Bachelor's,9.0,HR,2,43,3.2,41.0,10778.7
+EMP0362,37.0,Male,Bachelor's,16.0,IT,3,34,3.7,23.0,14249.22
+EMP0363,32.0,Female,Bachelor's,7.0,Finance,2,43,3.5,37.0,10766.01
+EMP0364,42.0,Male,Bachelor's,22.0,Finance,4,47,2.9,24.0,13976.69
+EMP0365,50.0,Male,Master's,28.0,IT,4,34,3.4,19.0,16485.34
+EMP0366,37.0,Female,Bachelor's,17.0,IT,2,47,4.5,69.0,11409.16
+EMP0367,30.0,Female,Diploma,3.0,Marketing,1,41,3.0,23.0,7197.49
+EMP0368,45.0,Male,Bachelor's,25.0,Finance,4,36,4.3,12.0,17098.48
+EMP0369,25.0,Female,High School,5.0,Operations,1,34,4.2,74.0,8249.74
+EMP0370,25.0,Female,High School,0.0,HR,1,36,4.2,30.0,7038.24
+EMP0371,51.0,Female,Master's,23.0,Finance,4,47,3.6,42.0,16910.57
+EMP0372,37.0,Male,Master's,10.0,Finance,3,52,2.5,14.0,12376.45
+EMP0373,37.0,Female,Bachelor's,9.0,Marketing,2,41,3.2,29.0,9030.09
+EMP0374,42.0,Female,High School,22.0,Finance,3,25,3.1,43.0,12688.92
+EMP0375,41.0,Female,Bachelor's,17.0,Marketing,4,45,4.1,36.0,14598.74
+EMP0376,24.0,Male,Master's,4.0,Finance,1,51,4.5,72.0,8481.88
+EMP0377,42.0,Male,Bachelor's,15.0,IT,2,45,5.0,16.0,12080.66
+EMP0378,24.0,Female,Master's,0.0,Marketing,1,44,4.3,34.0,7149.96
+EMP0379,48.0,Male,Master's,28.0,Operations,4,39,4.5,27.0,
+EMP0380,38.0,Female,PhD,16.0,Marketing,3,46,3.5,50.0,14338.91
+EMP0381,37.0,Male,Master's,17.0,IT,3,42,4.6,21.0,14669.09
+EMP0382,44.0,Female,Bachelor's,18.0,HR,4,44,3.2,38.0,14857.76
+EMP0383,46.0,Male,Master's,23.0,Finance,3,41,4.1,21.0,14357.58
+EMP0384,35.0,Male,Bachelor's,12.0,HR,3,50,3.8,28.0,11509.57
+EMP0385,30.0,Male,Diploma,5.0,Operations,2,36,3.5,28.0,8825.48
+EMP0386,30.0,Female,Bachelor's,4.0,Operations,1,39,3.5,49.0,7546.31
+EMP0387,46.0,Female,Master's,20.0,HR,5,45,3.5,15.0,16497.7
+EMP0388,36.0,Male,High School,10.0,IT,2,41,4.4,22.0,9859.85
+EMP0389,41.0,Female,PhD,20.0,Finance,4,43,4.8,14.0,16810.19
+EMP0390,30.0,Female,Master's,4.0,HR,3,43,3.6,31.0,11182.01
+EMP0391,35.0,Female,Bachelor's,12.0,Finance,3,39,3.9,31.0,11970.1
+EMP0392,34.0,Male,Bachelor's,10.0,IT,3,42,3.3,63.0,11581.23
+EMP0393,42.0,Female,Master's,18.0,Marketing,2,43,3.4,17.0,12535.52
+EMP0394,28.0,Female,Master's,5.0,Marketing,1,44,3.6,30.0,9595.87
+EMP0395,28.0,Female,Master's,2.0,HR,1,32,3.7,11.0,73003.04
+EMP0396,46.0,Female,Master's,22.0,Operations,3,47,5.0,39.0,16567.08
+EMP0397,48.0,Female,Bachelor's,26.0,Marketing,4,35,3.2,21.0,15705.95
+EMP0398,45.0,Male,Master's,22.0,IT,3,50,3.1,26.0,15223.21
+EMP0399,33.0,Female,PhD,6.0,Finance,2,38,3.7,21.0,11119.18
+EMP0400,42.0,Male,Diploma,14.0,Finance,2,37,3.9,34.0,11932.28
+EMP0401,53.0,Female,High School,29.0,Operations,5,45,3.9,24.0,15374.82
+EMP0402,44.0,Male,PhD,21.0,Marketing,4,39,2.5,15.0,15642.9
+EMP0403,47.0,Female,Bachelor's,20.0,Marketing,4,47,3.6,9.0,14300.54
+EMP0404,36.0,Female,Master's,15.0,HR,2,50,4.0,17.0,10783.44
+EMP0405,34.0,Female,Bachelor's,14.0,HR,3,38,3.2,25.0,12563.29
+EMP0406,40.0,Male,Bachelor's,19.0,Operations,3,41,3.4,52.0,13005.85
+EMP0407,21.0,Male,Bachelor's,0.0,Finance,1,37,3.5,9.0,7419.83
+EMP0408,30.0,Male,Bachelor's,5.0,Finance,2,44,4.1,24.0,12041.44
+EMP0409,41.0,Female,PhD,19.0,Finance,4,47,3.3,28.0,16241.31
+EMP0410,41.0,Male,Diploma,14.0,HR,4,45,4.2,19.0,12115.62
+EMP0411,38.0,Female,PhD,12.0,Operations,4,37,3.4,16.0,16081.73
+EMP0412,39.0,Female,High School,12.0,Operations,3,32,4.1,,11865.56
+EMP0413,43.0,Female,Bachelor's,23.0,HR,4,58,2.8,9.0,13745.17
+EMP0414,32.0,Male,PhD,9.0,Finance,2,37,4.0,9.0,14846.42
+EMP0415,34.0,Male,Master's,13.0,HR,3,43,3.0,35.0,12804.42
+EMP0416,37.0,Female,Bachelor's,17.0,Operations,5,45,3.2,29.0,14826.88
+EMP0417,44.0,Male,Bachelor's,24.0,Finance,4,44,3.2,61.0,14333.5
+EMP0418,53.0,Female,Bachelor's,28.0,HR,5,39,3.8,20.0,18247.79
+EMP0419,23.0,Male,Master's,0.0,HR,1,52,4.2,9.0,9211.81
+EMP0420,31.0,Female,Diploma,5.0,Operations,1,27,4.0,20.0,6383.47
+EMP0421,33.0,F,PhD,9.0,HR,2,52,3.7,38.0,11423.25
+EMP0422,33.0,Female,,,Marketing,1,40,4.5,44.0,11316.23
+EMP0423,36.0,Male,Bachelor's,14.0,Marketing,3,44,4.1,6.0,12673.27
+EMP0424,40.0,Male,Master's,12.0,Finance,3,42,3.5,55.0,12365.47
+EMP0425,21.0,Female,Diploma,1.0,Operations,1,41,3.1,17.0,5640.27
+EMP0426,33.0,Male,Master's,12.0,Operations,3,43,4.2,22.0,14097.7
+EMP0427,30.0,Male,Master's,9.0,Marketing,2,36,5.0,16.0,10872.38
+EMP0428,41.0,Male,Master's,17.0,HR,4,50,3.4,15.0,14566.51
+EMP0429,49.0,Male,High School,26.0,HR,4,35,2.6,37.0,
+EMP0430,36.0,Female,Bachelor's,9.0,IT,1,46,3.7,29.0,9730.78
+EMP0431,26.0,Female,PhD,4.0,Operations,1,43,3.1,10.0,9736.21
+EMP0432,38.0,Male,Master's,17.0,Marketing,4,49,2.9,22.0,14205.56
+EMP0433,29.0,Female,Bachelor's,3.0,Finance,1,33,4.0,23.0,8128.58
+EMP0434,49.0,Male,High School,29.0,HR,4,43,3.4,43.0,14213.9
+EMP0435,30.0,Female,Bachelor's,2.0,IT,1,37,4.3,31.0,8073.46
+EMP0436,30.0,Male,Master's,2.0,IT,2,43,3.7,37.0,11633.34
+EMP0437,42.0,Male,Diploma,16.0,HR,3,52,3.7,22.0,11908.24
+EMP0438,49.0,Female,Bachelor's,,Operations,5,45,3.5,73.0,17522.93
+EMP0439,37.0,Male,Diploma,15.0,Marketing,4,39,4.5,39.0,11785.3
+EMP0440,33.0,Female,Bachelor's,7.0,Operations,2,37,3.0,38.0,9711.55
+EMP0441,45.0,Male,Master's,22.0,IT,3,42,4.4,20.0,14903.85
+EMP0442,,Female,PhD,5.0,HR,1,37,3.6,42.0,10104.12
+EMP0443,,Female,Bachelor's,17.0,Operations,3,41,4.4,25.0,12457.3
+EMP0444,31.0,Female,Master's,7.0,Marketing,2,45,3.2,9.0,10337.93
+EMP0445,39.0,Male,Diploma,19.0,Marketing,3,47,3.9,22.0,13391.16
+EMP0446,38.0,Female,Bachelor's,18.0,Marketing,3,34,4.3,34.0,12496.18
+EMP0447,33.0,Male,Diploma,6.0,IT,2,27,3.3,15.0,9593.39
+EMP0448,45.0,Female,Bachelor's,20.0,Marketing,3,46,3.6,4.0,13132.31
+EMP0449,48.0,Female,Bachelor's,26.0,Operations,5,40,5.0,49.0,16655.06
+EMP0450,47.0,Male,Master's,20.0,Operations,3,29,3.6,5.0,13652.01
+EMP0451,21.0,Male,Bachelor's,0.0,IT,1,41,3.3,14.0,7359.75
+EMP0452,36.0,Male,Diploma,11.0,Finance,3,39,4.6,40.0,12217.48
+EMP0453,49.0,Female,Bachelor's,27.0,IT,4,36,3.7,37.0,16669.65
+EMP0454,31.0,Female,High School,5.0,IT,1,37,3.8,20.0,8431.6
+EMP0455,32.0,Male,Master's,4.0,Finance,2,25,3.7,8.0,11490.76
+EMP0456,38.0,Male,Bachelor's,14.0,I.T.,2,38,3.1,16.0,9370.2
+EMP0457,34.0,Female,Master's,13.0,Marketing,4,47,3.5,62.0,13800.7
+EMP0458,55.0,Female,Bachelor's,31.0,HR,4,38,3.8,18.0,16719.54
+EMP0459,46.0,Female,Bachelor's,25.0,Finance,5,36,5.0,74.0,16748.53
+EMP0460,50.0,Female,Bachelor's,28.0,Operations,4,44,2.9,45.0,15204.35
+EMP0461,32.0,Male,PhD,8.0,Finance,2,44,3.9,15.0,13368.19
+EMP0462,51.0,Female,Diploma,29.0,IT,4,47,4.4,22.0,15561.39
+EMP0463,35.0,Female,High School,15.0,Operations,2,48,4.3,44.0,8839.7
+EMP0464,37.0,Female,High School,9.0,HR,1,40,3.4,29.0,5955.51
+EMP0465,62.0,Female,Master's,40.0,Operations,5,41,4.3,36.0,18426.46
+EMP0466,42.0,Female,High School,22.0,Operations,4,41,3.3,15.0,13971.76
+EMP0467,48.0,Male,PhD,27.0,Operations,4,42,2.8,29.0,16268.32
+EMP0468,45.0,Male,Diploma,24.0,Operations,4,47,3.5,37.0,13453.78
+EMP0469,40.0,Female,PhD,17.0,HR,3,33,3.9,29.0,15440.8
+EMP0470,29.0,Male,Bachelor's,5.0,HR,3,42,3.5,22.0,11070.09
+EMP0471,44.0,Male,Master's,24.0,IT,3,32,,16.0,15908.17
+EMP0472,40.0,Female,Bachelor's,16.0,Marketing,2,44,5.0,14.0,12204.0
+EMP0473,42.0,Male,Bachelor's,20.0,Finance,4,44,2.8,10.0,15147.37
+EMP0474,28.0,Male,Bachelor's,5.0,Operations,1,39,3.5,26.0,7559.47
+EMP0475,40.0,Male,Bachelor's,20.0,Operations,4,37,3.0,23.0,14119.99
+EMP0476,38.0,Female,Master's,13.0,HR,3,36,2.9,12.0,11739.37
+EMP0477,32.0,Male,,12.0,IT,4,39,3.5,47.0,13187.31
+EMP0478,38.0,Male,Master's,16.0,Marketing,3,39,4.4,24.0,13910.51
+EMP0479,58.0,Male,Master's,32.0,Finance,3,37,3.6,19.0,16780.95
+EMP0480,42.0,Male,PhD,15.0,HR,3,53,3.3,19.0,14553.12
+EMP0481,47.0,Female,Master's,26.0,IT,4,43,4.1,7.0,16204.99
+EMP0482,38.0,Female,Master's,18.0,HR,4,39,2.8,45.0,110365.36
+EMP0483,41.0,Male,Bachelor's,14.0,Marketing,3,51,3.8,73.0,13028.17
+EMP0484,41.0,Female,PhD,16.0,Operations,3,40,4.4,19.0,15106.56
+EMP0485,24.0,Male,Bachelor's,0.0,Finance,1,38,3.5,16.0,4937.25
+EMP0486,42.0,Male,PhD,15.0,HR,4,28,,58.0,17532.31
+EMP0487,39.0,Female,Diploma,12.0,Operations,3,41,3.2,12.0,10967.8
+EMP0488,31.0,Female,Master's,11.0,Finance,3,41,3.3,46.0,13528.26
+EMP0489,42.0,Male,Bachelor's,,IT,3,40,3.3,25.0,11382.52
+EMP0490,,Female,High School,19.0,HR,4,57,2.7,17.0,13771.55
+EMP0491,48.0,Male,Bachelor's,25.0,Marketing,4,45,2.9,32.0,14416.01
+EMP0492,33.0,Female,Bachelor's,9.0,HR,3,48,2.6,33.0,11559.07
+EMP0493,35.0,Female,Bachelor's,14.0,IT,3,43,3.8,13.0,13166.09
+EMP0494,35.0,Male,High School,10.0,HR,2,41,3.3,47.0,10810.6
+EMP0495,30.0,Female,Bachelor's,7.0,IT,1,41,2.7,35.0,8264.12
+EMP0496,45.0,Male,PhD,21.0,Finance,4,30,3.1,4.0,18651.02
+EMP0497,33.0,Female,Master's,13.0,HR,4,50,1.9,26.0,12923.19
+EMP0498,36.0,Female,Bachelor's,8.0,HR,1,41,2.8,10.0,7909.94
+EMP0499,50.0,Female,Bachelor's,22.0,Operations,4,37,4.4,15.0,14584.09
+EMP0500,37.0,Female,Diploma,13.0,HR,3,41,3.7,18.0,11941.23
+EMP0501,40.0,Female,Bachelor's,17.0,Finance,3,33,4.0,46.0,107285.84
+EMP0502,22.0,Female,PhD,0.0,Operations,1,44,3.7,30.0,9159.44
+EMP0503,53.0,Female,Diploma,30.0,Operations,5,48,4.5,10.0,17282.83
+EMP0504,31.0,Female,Bachelor's,7.0,IT,1,32,3.5,14.0,8866.03
+EMP0505,39.0,Female,Bachelor's,12.0,Marketing,3,43,4.4,43.0,12132.35
+EMP0506,,Female,Bachelor's,4.0,Operations,1,34,2.5,43.0,8062.86
+EMP0507,26.0,Female,Bachelor's,0.0,Operations,1,40,3.5,48.0,6826.45
+EMP0508,46.0,Male,Bachelor's,21.0,HR,4,44,3.6,13.0,15107.62
+EMP0509,29.0,Male,High School,7.0,Operations,1,39,3.3,31.0,8534.8
+EMP0510,43.0,Female,Master's,20.0,HR,4,36,2.4,34.0,15116.12
+EMP0511,38.0,Male,Diploma,15.0,IT,4,35,3.9,56.0,13296.99
+EMP0512,26.0,Male,High School,6.0,HR,2,43,,20.0,7457.16
+EMP0513,41.0,Female,Master's,19.0,IT,2,45,2.7,,13797.71
+EMP0514,43.0,Male,Bachelor's,18.0,Operations,3,36,2.1,14.0,10272.08
+EMP0515,29.0,Male,Diploma,9.0,Finance,3,42,2.7,28.0,11120.01
+EMP0516,29.0,Male,Bachelor's,1.0,HR,1,38,3.4,12.0,7483.4
+EMP0517,43.0,Female,Bachelor's,19.0,Operations,3,33,2.4,4.0,12538.86
+EMP0518,29.0,Male,Diploma,1.0,Finance,2,46,3.1,20.0,8312.2
+EMP0519,44.0,Female,Diploma,16.0,Marketing,2,38,3.1,18.0,9584.08
+EMP0520,29.0,Female,Master's,1.0,Marketing,1,36,4.4,6.0,8791.26
+EMP0521,32.0,Female,Master's,7.0,HR,1,32,4.1,15.0,10141.08
+EMP0522,48.0,Female,Bachelor's,26.0,Finance,4,48,3.3,27.0,16359.75
+EMP0523,44.0,Male,PhD,17.0,IT,2,35,2.9,28.0,13701.81
+EMP0524,46.0,Male,Bachelor's,21.0,Marketing,2,54,4.0,12.0,12379.54
+EMP0525,35.0,Female,High School,8.0,Operations,1,51,3.8,33.0,7556.63
+EMP0526,30.0,Male,Bachelor's,7.0,Marketing,1,47,3.8,37.0,7292.29
+EMP0527,36.0,Female,High School,13.0,Finance,3,32,3.6,31.0,11717.03
+EMP0528,53.0,Male,Master's,27.0,IT,4,38,4.0,34.0,18399.89
+EMP0529,33.0,Male,Bachelor's,8.0,Operations,2,45,2.5,11.0,8971.54
+EMP0530,45.0,Female,Master's,21.0,Marketing,2,45,4.6,44.0,14041.53
+EMP0531,32.0,Female,High School,12.0,Operations,4,35,2.4,27.0,10565.93
+EMP0532,40.0,Female,High School,18.0,HR,3,46,2.2,24.0,9859.34
+EMP0533,50.0,Female,Bachelor's,27.0,IT,5,50,3.9,67.0,16438.81
+EMP0534,34.0,Female,Bachelor's,,IT,3,44,3.5,31.0,12566.33
+EMP0535,54.0,Female,PhD,26.0,Operations,5,45,1.8,35.0,17214.33
+EMP0536,34.0,Male,Bachelor's,6.0,IT,2,31,3.4,8.0,10047.39
+EMP0537,44.0,Female,Master's,18.0,IT,5,54,2.8,52.0,15154.34
+EMP0538,28.0,Female,Bachelor's,3.0,Finance,1,40,3.2,26.0,8349.55
+EMP0539,39.0,Male,Master's,19.0,Finance,2,46,4.2,8.0,13021.78
+EMP0540,33.0,Male,Bachelor's,10.0,HR,2,46,2.5,22.0,10082.57
+EMP0541,28.0,Female,PhD,7.0,Finance,3,47,2.2,34.0,11611.81
+EMP0542,39.0,Female,Diploma,12.0,Operations,1,42,4.0,56.0,9302.79
+EMP0543,41.0,Male,Master's,21.0,Marketing,3,41,3.3,77.0,14954.73
+EMP0544,27.0,Male,Diploma,3.0,Finance,1,36,3.9,31.0,7545.85
+EMP0545,36.0,Female,PhD,14.0,HR,2,39,4.5,16.0,12687.18
+EMP0546,35.0,Female,Bachelor's,11.0,Human Resources,4,40,3.7,6.0,12641.08
+EMP0547,25.0,Male,Master's,0.0,Marketing,1,38,4.9,19.0,9467.68
+EMP0548,36.0,Male,High School,13.0,Finance,2,41,2.5,2.0,7957.64
+EMP0549,45.0,Male,High School,24.0,Marketing,2,39,3.4,18.0,11438.84
+EMP0550,43.0,Male,Diploma,19.0,Finance,3,40,3.6,18.0,12295.3
+EMP0551,43.0,Male,Bachelor's,16.0,HR,3,41,4.3,24.0,12533.61
+EMP0552,48.0,Male,Diploma,20.0,Finance,3,37,2.9,9.0,14147.81
+EMP0553,44.0,Female,Bachelor's,17.0,IT,3,44,3.8,61.0,13573.67
+EMP0554,47.0,Female,Bachelor's,27.0,Finance,3,39,3.7,28.0,14774.58
+EMP0555,36.0,Male,Bachelor's,,Marketing,1,32,5.0,41.0,10442.48
+EMP0556,40.0,Female,Bachelor's,20.0,HR,3,47,3.7,47.0,13299.44
+EMP0557,35.0,Male,Diploma,9.0,Operations,1,32,3.0,12.0,8259.53
+EMP0558,48.0,Male,Bachelor's,21.0,HR,4,35,4.5,34.0,14472.9
+EMP0559,44.0,Male,Master's,21.0,IT,4,43,2.6,18.0,14404.5
+EMP0560,33.0,Female,Bachelor's,6.0,Finance,2,35,3.9,67.0,10126.46
+EMP0561,25.0,Female,Diploma,0.0,Operations,1,32,2.3,19.0,5143.77
+EMP0562,40.0,Male,PhD,15.0,Finance,3,51,3.5,19.0,14090.34
+EMP0563,24.0,Female,Bachelor's,4.0,HR,1,42,4.0,2.0,9468.9
+EMP0564,50.0,Female,Bachelor's,26.0,Marketing,5,44,4.3,28.0,17812.86
+EMP0565,39.0,Male,Master's,12.0,Marketing,3,39,4.0,23.0,12249.02
+EMP0566,43.0,Female,PhD,23.0,Operations,5,50,3.2,34.0,17361.45
+EMP0567,39.0,Male,Master's,16.0,Operations,4,36,4.0,7.0,15871.32
+EMP0568,33.0,Female,Bachelor's,13.0,Operations,3,41,3.7,23.0,
+EMP0569,42.0,Female,Bachelor's,19.0,Operations,3,44,3.5,57.0,13528.02
+EMP0570,41.0,Male,Bachelor's,16.0,Operations,3,44,4.3,25.0,12981.16
+EMP0571,49.0,Male,Bachelor's,22.0,Finance,4,38,3.2,16.0,15259.0
+EMP0572,41.0,Male,PhD,16.0,HR,2,39,4.0,14.0,13558.28
+EMP0573,27.0,Male,Bachelor's,4.0,Marketing,1,45,4.7,7.0,8146.21
+EMP0574,37.0,Male,Master's,12.0,Operations,4,50,2.4,19.0,12630.53
+EMP0575,26.0,Male,Bachelor's,0.0,IT,1,46,3.0,25.0,7937.59
+EMP0576,34.0,Female,Diploma,6.0,HR,3,48,4.3,34.0,10556.34
+EMP0577,35.0,Female,Bachelor's,11.0,IT,1,43,2.5,29.0,9870.61
+EMP0578,45.0,Female,Diploma,19.0,HR,4,49,3.7,28.0,13775.73
+EMP0579,39.0,Female,Diploma,18.0,Marketing,4,47,3.7,98.0,12471.39
+EMP0580,44.0,Male,Diploma,18.0,Marketing,4,48,4.4,36.0,13835.02
+EMP0581,40.0,Male,Bachelor's,14.0,IT,4,43,3.3,5.0,14044.7
+EMP0582,31.0,Male,Master's,10.0,HR,2,51,4.0,32.0,11476.6
+EMP0583,37.0,Female,Diploma,9.0,Marketing,3,44,3.3,13.0,10906.11
+EMP0584,48.0,Female,PhD,26.0,Marketing,5,34,3.9,25.0,17881.61
+EMP0585,25.0,Female,Bachelor's,4.0,Operations,2,52,4.3,13.0,10856.32
+EMP0586,30.0,Female,Bachelor's,4.0,Finance,2,43,2.8,42.0,9450.35
+EMP0587,42.0,Female,Diploma,15.0,IT,2,36,3.5,25.0,11312.17
+EMP0588,47.0,Female,Master's,27.0,IT,4,41,3.1,28.0,16608.27
+EMP0589,39.0,Male,Diploma,12.0,IT,3,45,3.3,23.0,10996.34
+EMP0590,,Female,Bachelor's,26.0,Operations,5,45,3.5,29.0,17200.27
+EMP0591,30.0,Male,Master's,5.0,IT,1,49,3.8,22.0,10794.27
+EMP0592,35.0,Female,Bachelor's,14.0,IT,4,40,4.1,37.0,14020.46
+EMP0593,40.0,Female,Bachelor's,17.0,Finance,4,42,3.8,14.0,14837.39
+EMP0594,45.0,Male,Diploma,21.0,IT,3,33,4.5,23.0,13316.56
+EMP0595,52.0,Female,Diploma,31.0,Operations,5,36,4.3,22.0,16808.83
+EMP0596,43.0,Male,High School,22.0,Finance,3,29,3.5,19.0,13759.22
+EMP0597,37.0,Male,Bachelor's,9.0,HR,2,46,3.8,17.0,10544.19
+EMP0598,27.0,Female,PhD,7.0,Marketing,1,45,2.6,30.0,9293.1
+EMP0599,34.0,Male,Bachelor's,8.0,Operations,2,34,4.2,23.0,9455.11
+EMP0600,43.0,Male,PhD,15.0,HR,4,45,3.0,14.0,14406.93
+EMP0601,33.0,Male,Bachelor's,6.0,IT,2,41,3.2,20.0,9773.43
+EMP0602,29.0,Male,Master's,6.0,Finance,3,38,3.5,9.0,11527.84
+EMP0603,38.0,Female,Master's,14.0,HR,1,37,3.1,10.0,11054.05
+EMP0604,47.0,Female,Master's,27.0,Finance,4,41,3.7,,17557.66
+EMP0605,34.0,Male,Bachelor's,13.0,IT,3,48,3.8,14.0,13050.18
+EMP0606,38.0,Female,High School,18.0,IT,3,41,3.6,45.0,13468.86
+EMP0607,30.0,Female,Master's,2.0,Operations,2,40,4.0,15.0,10243.57
+EMP0608,,Female,Master's,33.0,HR,5,44,3.9,17.0,154744.4
+EMP0609,30.0,Female,Master's,9.0,Finance,2,35,3.8,35.0,11013.63
+EMP0610,21.0,Male,Bachelor's,0.0,HR,1,38,3.8,15.0,7100.5
+EMP0611,26.0,Female,High School,0.0,Marketing,2,51,3.2,27.0,7946.43
+EMP0612,25.0,Male,Bachelor's,0.0,IT,1,-10,3.0,57.0,8426.63
+EMP0613,47.0,Male,Bachelor's,25.0,HR,4,41,4.5,69.0,15724.45
+EMP0614,46.0,Female,PhD,,Operations,5,44,4.7,37.0,17879.03
+EMP0615,34.0,Male,Bachelor's,6.0,Marketing,3,50,3.8,3.0,10758.41
+EMP0616,29.0,Male,Diploma,9.0,HR,1,52,4.3,20.0,8804.45
+EMP0617,5.0,Male,Master's,22.0,Operations,3,39,3.4,41.0,14482.31
+EMP0618,29.0,M,Bachelor's,6.0,Operations,2,52,3.4,3.0,9801.53
+EMP0619,43.0,female,Bachelor's,22.0,HR,2,44,5.0,15.0,13225.92
+EMP0620,36.0,Male,Diploma,13.0,Finance,2,41,2.6,27.0,9074.3
+EMP0621,45.0,Male,Diploma,18.0,IT,3,42,3.3,23.0,13330.94
+EMP0622,43.0,Female,Bachelor's,23.0,Marketing,4,32,2.8,33.0,12590.25
+EMP0623,38.0,Male,Master's,15.0,Finance,2,37,3.6,32.0,13608.07
+EMP0624,27.0,Female,Bachelor's,3.0,Finance,1,41,3.2,28.0,8136.37
+EMP0625,41.0,Male,Master's,18.0,finance,4,41,4.0,45.0,15785.85
+EMP0626,41.0,Female,Bachelor's,14.0,Mktg,3,34,3.5,32.0,12346.91
+EMP0627,40.0,Female,Bachelor's,12.0,Operations,3,38,3.7,22.0,13081.78
+EMP0628,24.0,Male,Bachelor's,0.0,Operations,1,37,4.1,5.0,6856.03
+EMP0629,34.0,Female,Bachelor's,12.0,Marketing,3,44,3.1,33.0,11925.4
+EMP0630,28.0,Male,Diploma,2.0,Finance,1,36,4.6,56.0,7157.51
+EMP0631,39.0,Male,Bachelor's,19.0,HR,4,47,4.2,40.0,14819.65
+EMP0632,37.0,Male,Bachelor's,11.0,Marketing,3,41,2.8,32.0,11971.71
+EMP0633,37.0,Female,Bachelor's,14.0,Operations,4,37,4.4,44.0,13394.99
+EMP0634,21.0,Male,Master's,1.0,HR,1,46,3.1,40.0,8535.71
+EMP0635,60.0,Female,High School,32.0,Finance,5,48,3.2,100.0,16804.87
+EMP0636,38.0,Male,Bachelor's,13.0,Operations,4,43,2.7,42.0,12707.34
+EMP0637,30.0,Female,Master's,6.0,HR,4,43,2.6,29.0,12666.98
+EMP0638,31.0,Female,Bachelor's,6.0,Finance,1,32,3.9,53.0,7355.99
+EMP0639,49.0,Male,Bachelor's,24.0,HR,2,43,2.6,18.0,13281.2
+EMP0640,43.0,Male,Bachelor's,20.0,IT,4,35,4.2,11.0,15291.59
+EMP0641,41.0,Male,Bachelor's,20.0,IT,4,45,4.4,13.0,14762.37
+EMP0642,39.0,Male,Bachelor's,16.0,HR,3,40,4.6,37.0,12474.74
+EMP0643,40.0,Male,PhD,13.0,Finance,3,37,3.3,32.0,12967.1
+EMP0644,21.0,Male,High School,0.0,Operations,1,47,2.9,53.0,5772.06
+EMP0645,40.0,Female,,20.0,Marketing,3,42,3.8,35.0,12199.4
+EMP0646,44.0,Female,High School,22.0,Operations,3,44,4.0,20.0,12907.3
+EMP0647,33.0,Female,High School,10.0,Marketing,2,45,3.3,32.0,8368.45
+EMP0648,40.0,Female,Bachelor's,17.0,HR,3,50,2.1,6.0,12561.43
+EMP0649,34.0,Female,Master's,,HR,3,39,3.4,32.0,11844.73
+EMP0650,28.0,Female,PhD,4.0,Operations,1,40,3.3,33.0,11352.05
+EMP0651,38.0,Female,Master's,11.0,IT,2,46,2.9,51.0,12017.42
+EMP0652,51.0,Male,PhD,25.0,Finance,4,44,,4.0,17569.04
+EMP0653,32.0,Male,Master's,10.0,Marketing,3,42,3.7,48.0,12545.94
+EMP0654,47.0,Male,Diploma,21.0,IT,3,38,3.5,55.0,14734.2
+EMP0655,34.0,Female,Bachelor's,9.0,HR,3,34,3.2,31.0,9594.81
+EMP0656,27.0,Female,Master's,3.0,IT,2,39,2.9,12.0,10587.34
+EMP0657,53.0,Male,Bachelor's,29.0,IT,5,35,2.8,18.0,16881.44
+EMP0658,36.0,Female,Master's,16.0,Operations,3,41,2.5,34.0,12947.51
+EMP0659,42.0,Male,Diploma,20.0,Finance,4,39,3.1,80.0,13203.06
+EMP0660,45.0,Female,Bachelor's,17.0,Operations,3,46,2.5,18.0,
+EMP0661,33.0,Male,Bachelor's,10.0,Marketing,2,46,3.0,35.0,10306.3
+EMP0662,57.0,Female,Bachelor's,37.0,Finance,5,52,2.8,42.0,19548.99
+EMP0663,32.0,Male,Diploma,11.0,HR,2,38,3.8,21.0,9901.89
+EMP0664,46.0,Female,Bachelor's,25.0,HR,4,45,3.7,7.0,15343.33
+EMP0665,44.0,Male,High School,,Finance,4,49,3.9,14.0,
+EMP0666,51.0,Male,High School,29.0,Operations,5,27,3.0,39.0,16365.94
+EMP0667,47.0,Female,Bachelor's,21.0,HR,4,43,3.8,19.0,15200.58
+EMP0668,49.0,Male,High School,21.0,IT,4,40,3.8,23.0,16177.33
+EMP0669,21.0,Male,Master's,0.0,IT,1,42,2.6,37.0,7983.79
+EMP0670,34.0,Female,Bachelor's,9.0,Marketing,2,42,4.6,31.0,10732.35
+EMP0671,36.0,Female,Master's,11.0,HR,2,45,4.1,9.0,10691.09
+EMP0672,47.0,Female,Master's,25.0,HR,5,40,4.6,24.0,17473.57
+EMP0673,22.0,Male,High School,,Marketing,1,59,3.0,41.0,5551.57
+EMP0674,31.0,Male,Master's,3.0,Marketing,2,31,2.7,22.0,8300.74
+EMP0675,30.0,Male,,5.0,IT,3,46,2.7,22.0,10503.09
+EMP0676,32.0,Male,PhD,8.0,IT,3,40,4.8,,14982.6
+EMP0677,38.0,Female,Diploma,17.0,HR,4,31,3.4,18.0,13786.34
+EMP0678,42.0,Female,Bachelor's,21.0,HR,4,36,3.7,28.0,14840.58
+EMP0679,28.0,Male,Diploma,5.0,Marketing,1,47,3.2,42.0,7370.59
+EMP0680,33.0,Male,Bachelor's,12.0,HR,3,35,3.7,38.0,11478.58
+EMP0681,32.0,Female,High School,10.0,Operations,2,30,2.9,27.0,7973.8
+EMP0682,21.0,Female,Master's,0.0,Operations,1,48,5.0,19.0,9393.99
+EMP0683,36.0,Male,Bachelor's,11.0,Marketing,2,39,4.6,24.0,12819.38
+EMP0684,47.0,Male,PhD,23.0,HR,4,38,2.5,14.0,15778.09
+EMP0685,42.0,Male,Master's,22.0,Operations,4,57,4.0,37.0,15991.3
+EMP0686,43.0,Male,Master's,20.0,Marketing,2,40,3.1,12.0,14259.87
+EMP0687,37.0,Female,Master's,14.0,HR,3,40,2.1,7.0,12815.5
+EMP0688,,Female,PhD,24.0,IT,3,46,3.2,30.0,16707.65
+EMP0689,39.0,Male,Bachelor's,15.0,IT,3,35,4.2,19.0,13411.31
+EMP0690,36.0,Male,Bachelor's,,Operations,2,40,4.4,51.0,12636.37
+EMP0691,46.0,Female,Bachelor's,18.0,Finance,3,36,3.2,,13587.52
+EMP0692,29.0,Male,PhD,4.0,Finance,2,42,3.8,23.0,11828.07
+EMP0693,27.0,Female,High School,5.0,Finance,1,47,4.2,40.0,5519.86
+EMP0694,38.0,Male,Master's,11.0,IT,3,42,3.2,13.0,13864.19
+EMP0695,42.0,Male,Bachelor's,15.0,HR,3,38,3.5,22.0,12643.93
+EMP0696,50.0,Female,Master's,22.0,Finance,4,38,3.7,26.0,15704.26
+EMP0697,35.0,Male,High School,10.0,Marketing,2,33,5.0,8.0,9394.11
+EMP0698,31.0,Male,Master's,6.0,Marketing,1,49,3.2,7.0,9295.96
+EMP0699,41.0,Female,Diploma,17.0,HR,4,47,1.5,9.0,9818.41
+EMP0700,46.0,Female,Bachelor's,19.0,Operations,3,44,3.5,16.0,14323.59
+EMP0444,31.0,Female,Master's,7.0,Marketing,2,45,3.2,9.0,10337.93
+EMP0207,44.0,Male,Diploma,21.0,HR,3,29,3.3,23.0,12083.44
+EMP0384,35.0,Male,Bachelor's,12.0,HR,3,50,3.8,28.0,11509.57
+EMP0599,34.0,Male,Bachelor's,8.0,Operations,2,34,4.2,23.0,9455.11
+EMP0422,33.0,Female,,,Marketing,1,40,4.5,44.0,11316.23
+EMP0151,44.0,Female,PhD,24.0,Marketing,5,49,3.8,8.0,19381.64
+EMP0199,37.0,Male,Bachelor's,11.0,HR,3,40,4.7,63.0,12610.54
+EMP0231,28.0,Male,PhD,0.0,Marketing,1,40,3.4,80.0,
+EMP0310,42.0,Female,Bachelor's,18.0,Finance,4,41,3.7,23.0,13940.18
+EMP0603,38.0,Female,Master's,14.0,HR,1,37,3.1,10.0,11054.05
+EMP0210,37.0,Male,Bachelor's,11.0,IT,3,44,4.4,12.0,12926.85
+EMP0112,33.0,Female,Bachelor's,12.0,Marketing,3,30,3.3,43.0,12227.62
